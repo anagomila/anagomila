@@ -1,6 +1,6 @@
 # ☘️ Hello! I'm Ana
 
-I'm a 19-year-old <b>full-stack developer</b> with a love for software that's both delightful to use and well-crafted under the hood. I'm methodical, collaborative, and direct in my approaches.
+I'm a 19-year-old <b>full-stack developer</b> with a love for software that's both delightful to use and well-crafted under the hood. I like to follow a methodical, collaborative, and direct approach to work.
 
 ## Technologies I work with
 
