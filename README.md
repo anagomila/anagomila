@@ -30,4 +30,4 @@ I'm a 19-year-old **full-stack developer** with a love for software that's both 
 
 ## What I'm up to
 
-As of **December 2026**, I'm working as a junior full-stack developer, completing freeCodeCamp's Responsive Web Design and JavaScript curricula, and studying web development formally at the same time.
+As of **December 2026**, I'm working as a junior full-stack developer, completing freeCodeCamp's Responsive Web Design and JavaScript curricula, and studying web development formally at the same time. [See my study progress](https://anagomila.github.io/study-checklist/view-only/).
